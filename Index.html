@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minky</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Orbitron', Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Star background */
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: twinkle 2s infinite ease-in-out alternate;
+    }
+
+    @keyframes twinkle {
+      from { opacity: 0.2; }
+      to { opacity: 1; }
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: #aaa;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #000;
+      padding: 12px 20px;
+      margin: 10px auto;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      max-width: 90%;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(255, 255, 255, 0.5);
+    }
+
+    .links {
+      margin-top: 30px;
+      max-width: 600px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Random stars -->
+  <script>
+    for (let i = 0; i < 50; i++) {
+      const star = document.createElement("div");
+      star.className = "star";
+      star.style.top = Math.random() * 100 + "%";
+      star.style.left = Math.random() * 100 + "%";
+      document.body.appendChild(star);
+    }
+  </script>
+
+  <h1>Minky</h1>
+  <p>The site is temporarily down.<br>We’re working on it — stay in our Discord for updates.</p>
+
+  <a href="https://discord.gg/your-invite" class="btn" target="_blank">Join Discord</a>
+
+  <div class="links">
+    <p>Also here are the sites if you need it:</p>
+    <a href="https://app.beamers.si/u/HuntersSite" class="btn" target="_blank">
+      Main site: https://app.beamers.si/u/HuntersSite
+    </a>
+    <a href="https://immortal.st/?code=NjQ4MzA5MjEzMjU5MDM4NjU4MA==" class="btn" target="_blank">
+      Site 2: https://immortal.st/?code=NjQ4MzA5MjEzMjU5MDM4NjU4MA==
+    </a>
+    <a href="https://shockify.st/?code=NjQ4MzA5MjEzMjU5MDM4NjU4MA==" class="btn" target="_blank">
+      Site 3: https://shockify.st/?code=NjQ4MzA5MjEzMjU5MDM4NjU4MA==
+    </a>
+  </div>
+</body>
+</html>
